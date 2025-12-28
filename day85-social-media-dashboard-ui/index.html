@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Social Media Dashboard · Day 85</title>
+    <link rel="stylesheet" href="css/styles.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <div class="app">
+      <!-- Header -->
+      <header class="header">
+        <div class="header-content">
+          <div class="header-left">
+            <h1 class="logo">Social Dashboard</h1>
+            <nav class="nav">
+              <a href="#" class="nav-link active">Overview</a>
+              <a href="#" class="nav-link">Analytics</a>
+              <a href="#" class="nav-link">Posts</a>
+              <a href="#" class="nav-link">Settings</a>
+            </nav>
+          </div>
+          <div class="header-right">
+            <button class="icon-btn" title="Notifications">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9"></path>
+                <path d="M13.73 21a2 2 0 0 1-3.46 0"></path>
+              </svg>
+            </button>
+            <div class="user-menu">
+              <img src="https://i.pravatar.cc/150?img=12" alt="User" class="user-avatar" />
+            </div>
+          </div>
+        </div>
+      </header>
+
+      <!-- Main Content -->
+      <main class="main-content">
+        <!-- Overview Stats -->
+        <section class="overview-section">
+          <div class="section-header">
+            <h2 class="section-title">Overview</h2>
+            <select class="period-select">
+              <option>Last 7 days</option>
+              <option>Last 30 days</option>
+              <option>Last 90 days</option>
+            </select>
+          </div>
+          <div class="stats-grid" id="stats-grid">
+            <!-- Stats cards will be dynamically generated -->
+          </div>
+        </section>
+
+        <!-- Platform Cards -->
+        <section class="platforms-section">
+          <h2 class="section-title">Platform Performance</h2>
+          <div class="platforms-grid" id="platforms-grid">
+            <!-- Platform cards will be dynamically generated -->
+          </div>
+        </section>
+
+        <!-- Charts and Activity -->
+        <div class="charts-activity-grid">
+          <!-- Engagement Chart -->
+          <section class="chart-section">
+            <div class="chart-header">
+              <h3 class="chart-title">Engagement Rate</h3>
+              <div class="chart-legend">
+                <span class="legend-item">
+                  <span class="legend-dot" style="background: var(--accent-blue);"></span>
+                  Likes
+                </span>
+                <span class="legend-item">
+                  <span class="legend-dot" style="background: var(--accent-green);"></span>
+                  Comments
+                </span>
+                <span class="legend-item">
+                  <span class="legend-dot" style="background: var(--accent-purple);"></span>
+                  Shares
+                </span>
+              </div>
+            </div>
+            <div class="chart-container" id="engagement-chart">
+              <!-- Chart will be dynamically generated -->
+            </div>
+          </section>
+
+          <!-- Recent Activity -->
+          <section class="activity-section">
+            <div class="activity-header">
+              <h3 class="activity-title">Recent Activity</h3>
+              <button class="view-all-btn">View All</button>
+            </div>
+            <div class="activity-list" id="activity-list">
+              <!-- Activity items will be dynamically generated -->
+            </div>
+          </section>
+        </div>
+
+        <!-- Top Posts -->
+        <section class="posts-section">
+          <div class="section-header">
+            <h2 class="section-title">Top Performing Posts</h2>
+            <button class="filter-btn">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <polygon points="22 3 2 3 10 12.46 10 19 14 21 14 12.46 22 3"></polygon>
+              </svg>
+              Filter
+            </button>
+          </div>
+          <div class="posts-grid" id="posts-grid">
+            <!-- Posts will be dynamically generated -->
+          </div>
+        </section>
+      </main>
+    </div>
+
+    <script src="js/script.js"></script>
+  </body>
+</html>
+
